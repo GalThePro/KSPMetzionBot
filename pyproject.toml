@@ -3,12 +3,11 @@ name = "ksp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
-    "fastapi",
-    "python-telegram-bot[job-queue]>=22.7",
-    "pytimeparse>=1.1.8",
-    "requests>=2.34.2",
-    "uvicorn",
+  "fastapi",
+  "python-telegram-bot[job-queue]>=22.7",
+  "pytimeparse>=1.1.8",
+  "requests>=2.34.2",
+  "uvicorn",
 ]
-
